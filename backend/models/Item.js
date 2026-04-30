@@ -29,7 +29,7 @@ const itemSchema = new mongoose.Schema(
     },
     temp:{
       type:Number,
-      max:[100],
+      max:[100, "Don't add items hotter than 100 degrees celcius"],
       default:0,
     }
   },
